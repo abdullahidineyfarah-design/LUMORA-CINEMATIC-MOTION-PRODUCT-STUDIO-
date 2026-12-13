@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lumora — Motion &amp; product studio for the scroll era</title>
+<meta name="description" content="Lumora is a motion and product studio that designs launches for the scroll era. Cinematic motion, 3D product films and launch identities for brands and startups that want to stand out on social.">
+<meta name="theme-color" content="#07040f">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumora">
+<meta property="og:title" content="Lumora — Motion that thinks ahead">
+<meta property="og:description" content="A motion and product studio designing launches for the scroll era.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lumora — Motion that thinks ahead">
+<meta name="twitter:description" content="A motion and product studio designing launches for the scroll era.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312043a'/%3E%3Cpath d='M32 8Q35 29 56 32Q35 35 32 56Q29 35 8 32Q29 29 32 8Z' fill='%23c8ff2e'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Lumora","description":"A motion and product studio that designs launches for the scroll era.","email":"hello@lumora.studio"}</script>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to selected work</a>
+
+<header class="site-header" id="siteHeader">
+  <a class="logo" href="#top" data-go="top" aria-label="Lumora — back to top">
+    <svg class="logo-mark" viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M32 4Q36 28 60 32Q36 36 32 60Q28 36 4 32Q28 28 32 4Z" fill="currentColor"/></svg>
+    <span>lumora</span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="#showcase" data-go="showcase">Showcase</a>
+    <a href="#work" data-go="work">Work</a>
+    <a href="#contact" data-go="contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <a class="btn btn-lime btn-sm" href="mailto:hello@lumora.studio?subject=Start%20a%20project">Start a project</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="sr-only">Menu</span><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#top" data-go="top">Home</a>
+    <a href="#showcase" data-go="showcase">Showcase</a>
+    <a href="#work" data-go="work">Work</a>
+    <a href="#contact" data-go="contact">Contact</a>
+    <a class="btn btn-lime" href="mailto:hello@lumora.studio?subject=Start%20a%20project">Start a project</a>
+  </nav>
+</div>
+
+<main id="main">
+  <!-- ============ HERO + SCROLL TRANSFORMATION ============ -->
+  <section class="story" id="top" aria-labelledby="hero-title">
+    <div class="stage" id="stage">
+      <div class="giant" id="giant" aria-hidden="true">
+        <span class="g1">Design that sells</span>
+        <span class="g2">Speed without compromise</span>
+        <span class="g3">Motion that stops the scroll</span>
+      </div>
+      <canvas id="gl" aria-hidden="true"></canvas>
+
+      <div class="hero-card-wrap" aria-hidden="true">
+        <div class="hero-card" id="heroCard"><div class="hc-glow"></div><div class="hc-grain"></div></div>
+      </div>
+
+      <div class="hero-copy" id="heroCopy">
+        <h1 class="hero-title" id="hero-title"><span>Motion that</span> <span>thinks ahead</span></h1>
+      </div>
+
+      <canvas class="star star-hero" id="starHero" tabindex="0" role="img" aria-label="Interactive glossy chrome four-point star. Drag to spin it, or use the arrow keys."></canvas>
+      <svg class="star-fallback" id="starFallbackHero" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#8b86a8"/><stop offset=".6" stop-color="#f1eeff"/><stop offset="1" stop-color="#5c5780"/></linearGradient></defs><path d="M32 4Q36 28 60 32Q36 36 32 60Q28 36 4 32Q28 28 32 4Z" fill="url(#chrome)"/></svg>
+
+      <div class="hero-foot" id="heroFoot">
+        <p class="hero-sub">A motion &amp; product studio designing launches for the scroll era.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lime" href="mailto:hello@lumora.studio?subject=Start%20a%20project">Start a project <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="#work" data-go="work">See the work</a>
+        </div>
+      </div>
+      <div class="scroll-hint" id="scrollHint" aria-hidden="true"><span>Scroll</span><i></i></div>
+
+      <div class="showcase-ui" id="showcaseUi" role="group" aria-label="Showcase carousel">
+        <button class="ctl" id="prevBtn" type="button" aria-label="Previous showcase card"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="cap" aria-live="polite" aria-atomic="true">
+          <span class="cap-idx" id="capIdx">01 / 05</span>
+          <strong class="cap-title" id="capTitle">Fintech product</strong>
+          <span class="cap-desc" id="capDesc">Card-forward launch film with kinetic interface moments.</span>
+        </div>
+        <button class="ctl" id="nextBtn" type="button" aria-label="Next showcase card"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Static showcase: shown for reduced-motion / no-WebGL; also gives crawlers and screen readers the content -->
+  <section class="showcase-static" id="showcase" aria-labelledby="showcase-h">
+    <h2 id="showcase-h" class="static-h"><span>Design that sells</span> <span>Speed without compromise</span> <span>Motion that stops the scroll</span></h2>
+    <ul class="static-grid" id="staticGrid"></ul>
+  </section>
+
+  <!-- ============ BEYOND ALL LIMITS ============ -->
+  <section class="beyond" id="beyond" aria-labelledby="beyond-h">
+    <div class="beyond-inner">
+      <h2 class="beyond-title" id="beyond-h">
+        <span class="bw bw-a" id="bwA">Beyond</span>
+        <span class="bw bw-b" id="bwB">all limits</span>
+      </h2>
+      <div class="ring-glow" id="ringGlow" aria-hidden="true"></div>
+      <canvas class="ring-canvas" id="ringCanvas" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PROJECTS ============ -->
+  <section class="work" id="work" aria-labelledby="work-h">
+    <header class="work-head">
+      <p class="eyebrow">Selected work</p>
+      <h2 id="work-h">Four launches.<br>Four moods.</h2>
+    </header>
+    <div class="projects" id="projects"></div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="cta" id="contact" aria-labelledby="cta-h">
+    <div class="cta-panel" id="ctaPanel">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="cta-content" id="ctaContent">
+        <canvas class="star star-cta" id="starCta" tabindex="0" role="img" aria-label="Interactive glossy chrome four-point star. Drag to spin it, or use the arrow keys."></canvas>
+        <svg class="star-fallback" id="starFallbackCta" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4Q36 28 60 32Q36 36 32 60Q28 36 4 32Q28 28 32 4Z" fill="url(#chrome)"/></svg>
+        <h2 id="cta-h">Let’s make the next thing people <em>stop scrolling</em> for</h2>
+        <a class="btn btn-lime btn-lg" href="mailto:hello@lumora.studio?subject=Start%20a%20project">Start a project <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="footer">
+  <div class="footer-grid">
+    <div class="f-about">
+      <p class="f-lead">Motion &amp; product studio for the scroll era.</p>
+      <a class="btn btn-ghost" href="mailto:hello@lumora.studio?subject=Start%20a%20project">Start a project</a>
+    </div>
+    <nav class="f-col" aria-label="Footer">
+      <h3>Navigate</h3>
+      <ul>
+        <li><a href="#showcase" data-go="showcase">Showcase</a></li>
+        <li><a href="#work" data-go="work">Work</a></li>
+        <li><a href="#contact" data-go="contact">Contact</a></li>
+        <li><a href="#top" data-go="top">Back to top ↑</a></li>
+      </ul>
+    </nav>
+    <div class="f-col">
+      <h3>Social</h3>
+      <ul>
+        <li><a href="https://www.instagram.com/lumorastudio" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://x.com/lumorastudio" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a href="https://www.linkedin.com/company/lumorastudio" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://www.youtube.com/@lumorastudio" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      </ul>
+    </div>
+    <div class="f-col">
+      <h3>Contact</h3>
+      <ul>
+        <li><span class="f-label">New projects</span><a href="mailto:hello@lumora.studio">hello@lumora.studio</a></li>
+        <li><span class="f-label">Press &amp; partnerships</span><a href="mailto:press@lumora.studio">press@lumora.studio</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wordmark" id="wordmark" aria-hidden="true">lumora</div>
+  <div class="footer-bottom">
+    <p>© <span id="year">2026</span> Lumora. All rights reserved.</p>
+    <p>Designed for the scroll era.</p>
+  </div>
+</footer>
+
+<script>/*__JS__*/</script>
+</body>
+</html>
